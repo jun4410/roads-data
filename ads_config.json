@@ -1,0 +1,64 @@
+{
+  "ads": [
+    {
+      "id": "photojoy-dating-1",
+      "category": "DATING PHOTO",
+      "badge": "PR",
+      "title": "【{area}】加工なしで自然体！恋活専門の出張プロフ撮影",
+      "description": "盛りすぎ写真によるギャップを防いでマッチング率を底上げ（PR）",
+      "ctaText": "撮影プランを見る（PR）",
+      "linkUrl": "https://px.a8.net/svt/ejp?a8mat=4BIRAI+GF7GHE+4HMW+5YJRM",
+      "imageUrl": "",
+      "target": "male",
+      "genre": "dating",
+      "scoreRange": "mid",
+      "peakTime": "day_off",
+      "isPortal": true
+    },
+    {
+      "id": "zigen-menscare-1",
+      "category": "MENS CARE",
+      "badge": "PR",
+      "title": "会う前の清潔感ケア！ベタつき・テカリを防ぐメンズ保湿ジェル",
+      "description": "1本でスキンケア完結。初対面の第一印象を自然に整える（PR）",
+      "ctaText": "公式ページを見る（PR）",
+      "linkUrl": "https://px.a8.net/svt/ejp?a8mat=4BIRAJ+6GSIB6+5CYY+61JSI",
+      "imageUrl": "",
+      "target": "male",
+      "genre": "general",
+      "scoreRange": "low",
+      "peakTime": "night_peak",
+      "isPortal": true
+    },
+    {
+      "id": "calmia-female-1",
+      "category": "BEAUTY CLINIC",
+      "badge": "PR",
+      "title": "最短5回でツルスベ美肌へ！医療永久脱毛カウンセリング",
+      "description": "加工アプリいらずの素肌ケア。まずは無料相談から（PR）",
+      "ctaText": "詳細を見る（PR）",
+      "linkUrl": "https://px.a8.net/svt/ejp?a8mat=4BIRAJ+7YDIR6+2NSW+BWVTE",
+      "imageUrl": "",
+      "target": "female",
+      "genre": "general",
+      "scoreRange": "all",
+      "peakTime": "day_off",
+      "isPortal": true
+    },
+    {
+      "id": "asipoke-diary-1",
+      "category": "AI STORY",
+      "badge": "PR",
+      "title": "あなたの日常が夜になると異世界物語に変わる『アシポケ 異世界日記』",
+      "description": "無料APIキー1つで遊べる新感覚AI日記アプリ（PR）",
+      "ctaText": "無料で試す（PR）",
+      "linkUrl": "https://diary.assistant-pocket.com",
+      "imageUrl": "",
+      "target": "all",
+      "genre": "all",
+      "scoreRange": "high",
+      "peakTime": "night_peak",
+      "isPortal": true
+    }
+  ]
+}
