@@ -16,6 +16,36 @@
       "isPortal": true
     },
     {
+      "id": "matchingphoto-dating-1",
+      "category": "DATING PHOTO",
+      "badge": "PR",
+      "title": "【{area}】プロ撮影で実物以上の好印象！月数百件の実績",
+      "description": "加工アプリ頼みの写真から卒業。自然な1枚で差をつける（PR）",
+      "ctaText": "撮影実績を見る（PR）",
+      "linkUrl": "https://px.a8.net/svt/ejp?a8mat=4BIRAK+C0U5KI+4MM2+5YJRM",
+      "imageUrl": "",
+      "target": "male",
+      "genre": "dating",
+      "scoreRange": "high",
+      "peakTime": "night_peak",
+      "isPortal": true
+    },
+    {
+      "id": "angel-diagnosis-1",
+      "category": "LOVE DIAGNOSIS",
+      "badge": "PR",
+      "title": "【無料】顔だけじゃない！あなたの恋愛・結婚タイプを性格診断",
+      "description": "写真に騙されない相手選びのヒントを無料でチェック（PR）",
+      "ctaText": "無料で診断する（PR）",
+      "linkUrl": "https://px.a8.net/svt/ejp?a8mat=4BIRAK+CIP5PU+2M6+TVJ4Y",
+      "imageUrl": "",
+      "target": "all",
+      "genre": "dating",
+      "scoreRange": "all",
+      "peakTime": "day_off",
+      "isPortal": true
+    },
+    {
       "id": "zigen-menscare-1",
       "category": "MENS CARE",
       "badge": "PR",
